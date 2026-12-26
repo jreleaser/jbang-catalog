@@ -1,8 +1,8 @@
 //usr/bin/env jbang "$0" "$@" ; exit $?
 //JAVA 8+
 //REPOS jitpack
-//DEPS com.github.jreleaser.jreleaser:jreleaser:development-2.x-SNAPSHOT
-// Generated with JReleaser 1.28.0-SNAPSHOT at 2026-11-10T23:37:20.31167752Z
+//DEPS com.github.jreleaser.jreleaser:jreleaser:main-SNAPSHOT
+// Generated with JReleaser 1.28.0-SNAPSHOT at 2026-12-26T03:08:33.53871033Z
 
 public class jreleaser_snapshot {
     public static void main(String... args) throws Exception {
